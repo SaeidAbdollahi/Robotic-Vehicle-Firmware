@@ -1,0 +1,17 @@
+# MPLAB X / XC16 build output
+build/
+dist/
+*.X/debug/
+*.X/dist/
+*.X/build/
+.generated_files/
+
+# MPLAB X private project settings
+nbproject/private/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+nbproject/Makefile-local-*.mk
